@@ -1,0 +1,36 @@
+name: SGOasis
+version: '${project.version}'
+main: me.wiki.sgoasis.SGOasis
+api-version: '1.21'
+
+commands:
+  opmenu:
+    description: "opmenu"
+  opmenu2:
+    description: "opmenu2"
+  whatisthegame:
+    description: "whatisthegame"
+  pair:
+    description: "pair"
+  pass:
+    description: "pass"
+  mingle:
+    description: "mingle"
+  opendoors:
+    description: "opens doors"
+  pentathlongetteams:
+    description: "gets pentathlon teams"
+  pentathlongo:
+    description: "starts pentathlon"
+  pentathlondone:
+    description: "pentathlon done"
+  redconfirm:
+    description: "confirms for red"
+  blueconfirm:
+    description: "confirms for blue"
+  skysquidnext:
+    description: "next phase of skysquid"
+  skysquidstart:
+    description: "starts skysquid"
+  changeplayercount:
+    description: "changes player count in playerJoins class"
